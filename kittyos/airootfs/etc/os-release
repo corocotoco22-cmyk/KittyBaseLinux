@@ -1,0 +1,4 @@
+NAME="KittyOS"
+PRETTY_NAME="Kitty Linux | Arch base"
+ID=kitty
+ID_LIKE=arch
